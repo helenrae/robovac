@@ -1,4 +1,4 @@
-"""RoboVac L35 Hybrid+ (T2192)"""
+"""RoboVac LR20 (T2192)"""
 from homeassistant.components.vacuum import VacuumEntityFeature
 from .base import RoboVacEntityFeature, RobovacCommand, RobovacModelDetails
 
