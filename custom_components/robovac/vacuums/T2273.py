@@ -1,3 +1,4 @@
+"""RoboVac G40 Hybrid+ (T2273)"""
 from homeassistant.components.vacuum import VacuumEntityFeature
 from .base import RoboVacEntityFeature, RobovacCommand, RobovacModelDetails
 

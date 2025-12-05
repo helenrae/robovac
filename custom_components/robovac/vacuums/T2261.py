@@ -1,3 +1,4 @@
+"""RoboVac X8 Hybrid (T2261)"""
 from homeassistant.components.vacuum import VacuumEntityFeature
 from .base import RoboVacEntityFeature, RobovacCommand, RobovacModelDetails
 

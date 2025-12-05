@@ -1,3 +1,4 @@
+"""RoboVac L50 (T2275)"""
 from homeassistant.components.vacuum import VacuumEntityFeature
 from .base import RoboVacEntityFeature, RobovacCommand, RobovacModelDetails
 
